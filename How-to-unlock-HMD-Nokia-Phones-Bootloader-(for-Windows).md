@@ -16,7 +16,7 @@ Due to the use of Bat2Exe, it may be considered a Trojan, please allow it.
 
 After reading the instructions, press any key to continue and disconnect your phone to connect to the computer.
 At this point the phone should be automatically placed into Download mode.
-When there is a certain chance, you will encounter a shutdown charging animation directly on the mobile phone. Please keep the phone's volume minus and the power button to turn on when you keep the phone connected.
+When there is a certain chance, you will encounter a shutdown charging animation directly on the mobile phone. Please keep the phone's volume down and the power button to turn on when you keep the phone connected.
 
 IMAGE-(PLACEHOLDERB002.png)
 
