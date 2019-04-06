@@ -11,7 +11,7 @@ https://github.com/StollD/NOST/releases
 
 ![](http://fihfirmwarecn.applinzi.com/newunlock/A001.png)
 
-请打开 hmd_qualcomm_unlock_cn_1.0.0.m4.exe，![](http://fihfirmwarecn.applinzi.com/newunlock/它的源代码请看这里.png)(https://github.com/HikariCalyx/OSTRemote/blob/master/FlashingScript/qualcomm_unlock_script_cn.bat)
+请打开 hmd_qualcomm_unlock_cn_1.0.0.m4.exe，![它的源代码请看这里](https://github.com/HikariCalyx/OSTRemote/blob/master/FlashingScript/qualcomm_unlock_script_cn.bat)
 由于使用了 Bat2Exe ，可能会被视作木马程序，请将其放行。
 
 阅读完使用说明之后，请按任意键继续，并将手机关机连接电脑。
